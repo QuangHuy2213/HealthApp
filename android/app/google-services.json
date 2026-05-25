@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "562802534598",
+    "project_id": "healthapp-bf8ea",
+    "storage_bucket": "healthapp-bf8ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562802534598:android:374738dbb7817bb64fcfc7",
+        "android_client_info": {
+          "package_name": "com.example.health_tracker_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "562802534598-ncbvc07pm5pgfq5viglchjnat3umrhaq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.health_tracker_app",
+            "certificate_hash": "fc97a1bbd160053eb24e3acd82ac43b4bbf5c572"
+          }
+        },
+        {
+          "client_id": "562802534598-oebkiu7ug9g4pqgr85hob181p4hu0cu4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvfdZDTwdAkjuJ5KpUZgIsFPrk2aA-xwE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "562802534598-oebkiu7ug9g4pqgr85hob181p4hu0cu4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
